@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Programme Klinch Creators</title>
+<meta name="description" content="Le kit des créateurs Klinch : réglages iPhone, tournage, safe zone, export CapCut, publication en HD, musique, horaires et idées de contenus.">
+<meta name="theme-color" content="#111111">
+<link rel="icon" href="/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="apple-mobile-web-app-title" content="Klinch Creators">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Programme Klinch Creators">
+<meta property="og:description" content="Ton kit créateur : 10 points pour être au top sur ta création de contenu.">
+<meta property="og:image" content="/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--k:#111;--y:#fff72e;--o:#fd9500;--g:#6b6962;--l:#e9e7e1}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:60px;scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--k);font:17px/1.55 Inter,system-ui,-apple-system,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+h1,h2{font-family:Anton,"Arial Narrow",Impact,sans-serif;font-weight:400;text-transform:uppercase;line-height:1.02;margin:0}
+p{margin:0}
+a{color:inherit}
+.w{max-width:1160px;margin:0 auto;padding:0 max(22px,env(safe-area-inset-left,0px)) 0 max(22px,env(safe-area-inset-right,0px))}
+
+/* top */
+.top{position:sticky;top:0;z-index:9;background:var(--k)}
+.top .w{display:flex;align-items:center;justify-content:space-between;height:52px}
+.top img{height:26px;width:auto}
+.top span{color:#fff;font-weight:700;font-size:14px}
+.prog{height:3px;background:#2a2a2a}.prog i{display:block;height:100%;width:0;background:var(--y)}
+
+/* hero */
+.hero{background:var(--k);color:#fff;padding:56px 0 64px}
+.hero h1{font-size:clamp(56px,15vw,96px)}
+.tag{display:inline-block;background:var(--y);color:var(--k);padding:0 .14em;transform:rotate(-2deg);box-shadow:5px 5px 0 var(--o);margin:.06em 0 .1em}
+.hero{text-align:center}.hero p{font-size:19px;color:#ddd;margin:22px auto 0;max-width:34ch}
+.hero .tocl{font-weight:700;font-size:14px;color:#aaa;margin:44px auto 12px;max-width:none}
+.toc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:0 auto;padding:0;list-style:none;counter-reset:t;max-width:880px;text-align:left}
+.toc li{counter-increment:t}
+.toc a{display:flex;gap:10px;align-items:center;min-height:56px;padding:8px 12px;border-radius:14px;background:#1f1f1f;border:1.5px solid #333;text-decoration:none;font-weight:700;font-size:15px;line-height:1.2;transition:background .15s,transform .15s}
+.toc a::before{content:counter(t);flex:none;width:28px;height:28px;border-radius:50%;background:var(--y);color:var(--k);display:grid;place-items:center;font:400 15px Anton,Impact,sans-serif}
+.toc a::after{content:"↓";margin-left:auto;color:var(--y);font-weight:800}
+.toc a:hover,.toc a:focus-visible{background:var(--y);color:var(--k);border-color:var(--y);outline:none}
+.toc a:hover::before,.toc a:focus-visible::before{background:var(--k);color:var(--y)}
+.toc a:hover::after,.toc a:focus-visible::after{color:var(--k)}
+.toc a:active{transform:scale(.97)}
+@media(min-width:900px){.toc{grid-template-columns:repeat(5,minmax(0,1fr))}}
+
+/* sections */
+section{padding:72px 0 8px}
+.n{font:400 18px Anton,Impact,sans-serif;color:var(--o);display:block;margin-bottom:6px}
+h2{font-size:clamp(38px,9vw,54px);margin-bottom:14px}
+.lead{font-size:19px;color:var(--g);margin-bottom:32px;max-width:32ch}
+.do{list-style:none;padding:0;margin:0 0 8px;display:grid;gap:22px}
+.do li{padding-left:22px;position:relative}
+.do li::before{content:"";position:absolute;left:0;top:.55em;width:9px;height:9px;border-radius:50%;background:var(--k)}
+.do b{display:block;font-size:18px}
+.do span{color:var(--g)}
+.where{display:inline-flex;flex-wrap:wrap;gap:6px;align-items:center;font-weight:700;font-size:15px;margin-bottom:24px}
+.where span{background:var(--y);padding:4px 10px;border-radius:8px}
+hr{border:0;border-top:1px solid var(--l);margin:72px 0 0}
+
+/* screenshots */
+.shots{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 22px 18px;margin:0 -22px 8px;scroll-padding:0 22px;scrollbar-width:none}
+.shots::-webkit-scrollbar{display:none}
+.shots figure{margin:0;flex:0 0 min(62vw,230px);scroll-snap-align:start}
+.shots img{border-radius:18px;border:1px solid var(--l);background:#000}
+.shots figcaption{font-size:15px;margin-top:10px;font-weight:600}
+.shots figcaption b{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--k);color:var(--y);font-size:13px;margin-right:6px}
+.hint{font-size:14px;color:var(--g);margin:-8px 0 26px}
+.pf{font-weight:800;font-size:15px;margin:28px 0 12px;display:flex;align-items:center;gap:8px}
+.pf::before{content:"";width:8px;height:8px;background:var(--o);border-radius:2px}
+
+/* memo */
+.memo{background:var(--y);border-radius:20px;padding:24px 24px 26px;margin:40px 0 0}
+.memo h3{font:400 24px/1.1 Anton,Impact,sans-serif;text-transform:uppercase;margin:0 0 14px}
+.memo ul{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.memo li{display:flex;gap:10px;font-weight:600}
+.memo li::before{content:"→";font-weight:800}
+
+/* big figures */
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 20px;margin:0 0 36px}
+.figs strong{display:block;font:400 clamp(40px,11vw,56px)/1 Anton,Impact,sans-serif}
+.figs span{color:var(--g);font-size:15px}
+.no b::before{content:"Non. ";color:var(--o)}
+
+/* safe zone */
+.sz{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:24px;align-items:start;margin-bottom:8px}
+.sz img{border-radius:16px;background:repeating-conic-gradient(#e6e6e6 0 25%,#fff 0 50%) 0 0/14px 14px;border:1px solid var(--l)}
+.rule{font:400 clamp(28px,7vw,38px)/1.08 Anton,Impact,sans-serif;text-transform:uppercase;margin:0 0 32px}
+.rule mark{background:var(--y);padding:0 .08em}
+.btn{text-decoration:none;display:flex;align-items:center;justify-content:center;width:100%;min-height:56px;border-radius:14px;background:var(--k);color:var(--y);font:800 17px Inter,sans-serif;border:0;cursor:pointer;margin:20px 0 8px}
+.lkb{border:0;font:inherit;font-weight:800;cursor:pointer;min-height:32px}
+.lb{position:fixed;inset:0;z-index:50;background:rgba(17,17,17,.88);display:grid;place-items:center;padding:20px;overflow:auto}
+.lb[hidden]{display:none}
+.lbin{background:#fff;border-radius:20px;padding:18px;max-width:420px;width:100%;text-align:center}
+.lbin p{font-size:15px;margin-bottom:12px}
+.lbin img{max-height:62vh;width:auto;margin:0 auto;border-radius:12px;background:repeating-conic-gradient(#e6e6e6 0 25%,#fff 0 50%) 0 0/14px 14px;border:1px solid var(--l)}
+.lbin .btn{margin:14px 0 0}
+.btn:focus-visible{outline:3px solid var(--o);outline-offset:3px}
+.small{font-size:14px;color:var(--g)}
+.small a{font-weight:700}
+
+/* time */
+
+/* content */
+
+/* accounts */
+.acc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px}
+.acc h3{font:400 26px Anton,Impact,sans-serif;text-transform:uppercase;margin:0 0 6px}
+.acc ul{list-style:none;margin:0 0 28px;padding:0}
+.acc li{border-bottom:1px solid var(--l)}
+.acc a{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:52px;text-decoration:none;font-weight:700;font-size:16px}
+.acc a span{overflow-wrap:anywhere}
+.acc a em{flex:none;font-style:normal;font-size:12px;font-weight:800;padding:3px 8px;border-radius:999px;background:var(--k);color:#fff}
+.acc a em.tt{background:var(--y);color:var(--k)}
+.acc a:hover span,.acc a:focus-visible span{text-decoration:underline}
+
+footer{background:var(--k);color:#aaa;font-size:14px;margin-top:88px;padding:36px 0}
+footer .w{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+footer img{height:30px;width:auto}
+
+
+h4{font-family:Anton,"Arial Narrow",Impact,sans-serif;font-weight:400;text-transform:uppercase;line-height:1.02;margin:0}
+.lk{background:var(--y);color:var(--k);font-weight:800;text-decoration:none;padding:1px 6px;border-radius:6px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.lk:hover,.lk:focus-visible{background:var(--k);color:var(--y);outline:none}
+.pc .lk{background:transparent;color:var(--y);text-decoration:underline;text-underline-offset:3px;padding:0}
+
+/* layout responsive */
+.hero .w{display:grid;gap:8px}
+@media(min-width:900px){
+ .hero{padding:88px 0 96px}
+ section{padding:104px 0 8px}
+ section .w{display:grid;grid-template-columns:minmax(0,360px) minmax(0,1fr);gap:64px;align-items:start}
+ .hd{position:sticky;top:88px}
+ .bd{max-width:660px}
+ .lead{margin-bottom:0}
+ .shots figure{flex-basis:240px}
+}
+
+/* illustration tete */
+.face{position:relative;width:min(240px,64vw);margin:0 0 28px}
+.fph{aspect-ratio:9/16;border:6px solid var(--k);border-radius:30px;overflow:hidden;position:relative;background:var(--y)}
+.fph svg{width:100%;height:100%;display:block}
+.face .rec{position:absolute;top:16px;left:16px;display:flex;align-items:center;gap:6px;background:var(--k);color:#fff;font:800 12px/1 Inter,sans-serif;padding:6px 10px;border-radius:999px}
+.face .rec i{width:8px;height:8px;border-radius:50%;background:#ff3b30;animation:blink 1.2s infinite}
+.bub{position:absolute;right:-18px;top:38%;background:var(--k);color:var(--y);font:400 20px/1 Anton,Impact,sans-serif;text-transform:uppercase;padding:10px 14px;border-radius:14px 14px 14px 2px;transform:rotate(4deg)}
+
+/* carousels (tourne) */
+.carw{position:relative;margin-bottom:12px}
+.car{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 22px 16px;margin:0 -22px;scrollbar-width:none;scroll-padding:0 22px}
+.car::-webkit-scrollbar{display:none}
+.card{flex:0 0 min(76vw,270px);scroll-snap-align:start;background:#fff;border:2px solid var(--k);border-radius:20px;padding:14px;box-shadow:5px 5px 0 var(--k);display:flex;flex-direction:column;gap:8px}
+.card h4{font-size:24px;margin-top:4px}
+.card p{font-size:15px;color:var(--g)}
+.card .vis{height:150px;border-radius:12px;background:#f6f4ef;display:grid;place-items:center;overflow:hidden;position:relative}
+.card .vis svg{width:100%;height:100%}
+.card.y{background:var(--y)}.card.y p{color:#3b3a36}.card.y .vis{background:#fff}
+.nav{display:none;gap:10px;justify-content:flex-end}
+.nav button{width:46px;height:46px;border-radius:50%;border:2px solid var(--k);background:#fff;font:800 18px Inter,sans-serif;cursor:pointer}
+.nav button:focus-visible{outline:3px solid var(--o);outline-offset:2px}
+@media(min-width:900px){.nav{display:flex}.hint{display:none}.car{margin:0;padding:4px 4px 16px;scroll-padding:0}}
+.swipe{display:none}
+.tap{position:absolute;width:22px;height:22px;margin-top:-11px;border-radius:50%;background:rgba(253,149,0,.45);border:2px solid var(--o);animation:tap 1.6s infinite;pointer-events:none}
+.mini9{aspect-ratio:9/16;border:3px solid var(--k);border-radius:14px;background:linear-gradient(#6b4a2c,#2a1d12);position:relative;overflow:hidden}
+.mini9 .z{position:absolute;left:5%;right:5%;top:11%;bottom:19%;border:2.5px dashed var(--y);border-radius:4px}
+
+/* ordi card */
+.pc{background:var(--k);color:#fff;border-radius:22px;padding:24px;margin-top:36px;box-shadow:6px 6px 0 var(--o)}
+.pc svg{width:100%;max-width:240px;height:auto;display:block;margin-bottom:16px}
+.pc h3{font:400 30px/1.05 Anton,Impact,sans-serif;text-transform:uppercase;margin:0 0 10px;color:var(--y)}
+.pc p{color:#e6e3da}
+.pc .nope{margin-top:10px;font-weight:700;color:#fff;display:flex;gap:8px}
+.pc .nope::before{content:"✕";color:var(--o);font-weight:800}
+
+/* slots */
+.slots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-bottom:22px}
+.slots div{border-radius:20px;padding:18px 18px 20px;display:flex;flex-direction:column;gap:4px}
+.slots svg{width:34px;height:34px;margin-bottom:6px}
+.slots strong{font:400 clamp(34px,9vw,52px)/1 Anton,Impact,sans-serif}
+.slots span{font-weight:700;font-size:14px}
+.slots .s1{background:var(--y);color:var(--k)}
+.slots .s2{background:var(--k);color:#fff}.slots .s2 span{color:#bbb}
+
+/* quoi poster */
+.trio{display:grid;gap:12px;margin-bottom:40px}
+.trio div{border-radius:20px;padding:20px 20px 22px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 14px;align-items:center}
+.trio span{grid-row:span 2;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font:400 22px Anton,Impact,sans-serif}
+.trio b{font-size:19px}
+.trio p{font-size:15px}
+.t1{background:#f6f4ef}.t1 span{background:var(--k);color:var(--y)}.t1 p{color:var(--g)}
+.t2{background:var(--y)}.t2 span{background:var(--k);color:var(--y)}
+.t3{background:var(--k);color:#fff}.t3 span{background:var(--y);color:var(--k)}.t3 p{color:#ccc}
+.hook{margin-bottom:28px}
+.hook .pf{margin-top:0}
+.tip{display:grid;grid-template-columns:minmax(0,120px) minmax(0,1fr);gap:18px;align-items:center;margin-top:24px;padding:16px;border-radius:20px;background:#f6f4ef}
+.tip img{border-radius:12px}
+.srch{white-space:nowrap;font-size:15px;display:inline-flex;align-items:center;gap:8px;background:#fff;border:2px solid var(--k);border-radius:999px;padding:8px 16px;font-weight:800;margin:10px 0}
+.srch::before{content:"";width:12px;height:12px;border:2.5px solid var(--k);border-radius:50%;box-shadow:4px 4px 0 -2.5px var(--k)}
+.hbar{display:flex;height:50px;border-radius:12px;overflow:hidden;margin-bottom:12px;border:2px solid var(--k)}
+.hbar b{flex:0 0 26%;background:var(--y);display:grid;place-items:center;font:400 20px Anton,Impact,sans-serif}
+.hbar span{flex:1;display:flex;align-items:center;padding-left:12px;color:var(--g);font-size:14px;font-weight:600;background:#f6f4ef}
+.ten{display:flex;align-items:center;gap:16px;margin-bottom:8px;font-weight:600}
+.ten strong{flex:none;font:400 64px/1 Anton,Impact,sans-serif;color:var(--o)}
+@keyframes tap{0%{transform:scale(.6);opacity:1}70%{transform:scale(1.4);opacity:0}100%{opacity:0}}
+@keyframes blink{50%{opacity:.2}}
+@keyframes wipe{0%,30%{transform:translateX(-60%)}60%,100%{transform:translateX(60%)}}
+@keyframes zoom{0%,40%{left:6px}55%,100%{left:46px}}
+@keyframes lock{0%,30%{opacity:0;transform:scale(1.4)}45%,100%{opacity:1;transform:scale(1)}}
+@keyframes dash{from{stroke-dashoffset:0}to{stroke-dashoffset:264}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important}}
+
+@media(max-width:520px){.acc{grid-template-columns:minmax(0,1fr)}.sz{grid-template-columns:minmax(0,1fr)}.sz img{max-width:200px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<div class="top">
+  <div class="w"><img src="/logo.png" alt="Klinch"><span id="ch">Kit créateur</span></div>
+  <div class="prog"><i id="prog"></i></div>
+</div>
+
+<header class="hero">
+  <div class="w">
+    <div>
+    <h1>Ton kit<br><span class="tag">créateur</span><br>Klinch</h1>
+    <p>Garde ce kit sous la main sur ton tel et scrolle les 10 points pour être au top sur ta création de contenu.</p>
+    </div>
+    <p class="tocl">Choisis un point pour y aller direct</p>
+    <ol class="toc">
+      <li><a href="#tete">Montre ta tête</a></li>
+      <li><a href="#iphone">Règle ton iPhone</a></li>
+      <li><a href="#tournage">Tourne</a></li>
+      <li><a href="#safe">Safe zone</a></li>
+      <li><a href="#export">L'export CapCut</a></li>
+      <li><a href="#enligne">Publier la vidéo</a></li>
+      <li><a href="#musique">La musique</a></li>
+      <li><a href="#horaires">Quand poster</a></li>
+      <li><a href="#contenus">Quoi poster</a></li>
+      <li><a href="#comptes">Inspi</a></li>
+    </ol>
+  </div>
+</header>
+
+<main>
+<section id="tete" data-t="Montre ta tête"><div class="w">
+<div class="hd">
+  <span class="n">1</span>
+  <h2>Montre ta tête</h2>
+  <p class="lead">On suit des gens, pas des comptes.</p>
+</div><div class="bd">
+  <div class="face" role="img" aria-label="Un téléphone qui filme un visage souriant">
+    <div class="fph">
+      <svg viewBox="0 0 100 180" aria-hidden="true">
+        <rect width="100" height="180" fill="#fff72e"/>
+        <circle cx="50" cy="78" r="44" fill="#fff" opacity=".55"/>
+        <path d="M14 180 C16 140 32 126 50 126 C68 126 84 140 86 180Z" fill="#111"/>
+        <rect x="43" y="104" width="14" height="24" rx="6" fill="#c88d63"/>
+        <ellipse cx="50" cy="78" rx="23" ry="29" fill="#e0a77c"/>
+        <path d="M26 74 C24 44 40 38 52 38 C66 38 78 48 75 74 C68 58 56 54 44 58 C36 60 30 66 26 74Z" fill="#111"/>
+        <ellipse cx="41" cy="80" rx="2.6" ry="3.1" fill="#111"/><ellipse cx="59" cy="80" rx="2.6" ry="3.1" fill="#111"/>
+        <path d="M41 94 Q50 102 59 94" stroke="#111" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+        <circle cx="33" cy="90" r="4" fill="#fd9500" opacity=".5"/><circle cx="67" cy="90" r="4" fill="#fd9500" opacity=".5"/>
+      </svg>
+      <span class="rec"><i></i>REC</span>
+    </div>
+    <span class="bub">c'est moi !</span>
+  </div>
+  <p>Ton visage, tes expressions, ta vibe : c'est ça qui fait revenir les gens. Tout le reste sert à te mettre en valeur.</p>
+</div></div></section>
+
+<section id="iphone" data-t="Règle ton iPhone"><div class="w">
+<div class="hd">
+  <span class="n">2</span>
+  <h2>Règle ton iPhone</h2>
+  <p class="lead">Une fois. Après t'y touches plus.</p>
+</div><div class="bd">
+  <div class="where"><span>Réglages</span>→<span>Caméra</span>→<span>Enregistrer une vidéo</span></div>
+  <div class="shots">
+    <figure><img src="/img/iphone-1.jpg" alt="Enregistrer une vidéo : 4K à 30 ips coché"><figcaption><b>1</b>Choisis 4K à 30 ips</figcaption></figure>
+    <figure><img src="/img/iphone-2.jpg" alt="Caméra, Composition : Grille, Niveau et Afficher les éléments hors du cadre activés, miroir désactivé, encadré en rouge"><figcaption><b>2</b>Règle la composition</figcaption></figure>
+    <figure><img src="/img/iphone-3.jpg" alt="Vidéo HDR désactivée et Verrouiller la balance des blancs activé, encadrés en rouge"><figcaption><b>3</b>HDR off, balance des blancs on</figcaption></figure>
+  </div>
+  <p class="hint">Swipe →</p>
+</div></div></section>
+
+<section id="tournage" data-t="Tourne"><div class="w">
+<div class="hd">
+  <span class="n">3</span>
+  <h2>Tourne</h2>
+  <p class="lead">Avant de lancer, puis pendant.</p>
+</div><div class="bd">
+  <p class="pf">Avant</p>
+  <div class="carw"><div class="car" tabindex="0" aria-label="Avant de tourner">
+      <article class="card">
+        <div class="vis"><svg viewBox="0 0 200 150" aria-hidden="true"><rect x="40" y="18" width="120" height="114" rx="22" fill="#111"/><circle cx="100" cy="75" r="34" fill="#333"/><circle cx="100" cy="75" r="20" fill="#0b2f4a"/><circle cx="92" cy="67" r="6" fill="#fff" opacity=".7"/><g style="animation:wipe 2.4s infinite;transform-box:fill-box"><rect x="80" y="50" width="44" height="50" rx="10" fill="#fff72e" stroke="#111" stroke-width="3"/></g></svg></div>
+        <h4>Essuie l'objectif</h4><p>Un coup de t-shirt et c'est net.</p>
+      </article>
+      <article class="card">
+        <div class="vis"><svg viewBox="0 0 200 150" aria-hidden="true"><circle cx="40" cy="58" r="18" fill="#fd9500"/><g stroke="#fd9500" stroke-width="4" stroke-linecap="round"><line x1="40" y1="28" x2="40" y2="18"/><line x1="12" y1="58" x2="4" y2="58"/><line x1="20" y1="38" x2="13" y2="31"/><line x1="20" y1="78" x2="13" y2="85"/></g><path d="M62 58 L120 40 L120 100 L62 70Z" fill="#fff72e" opacity=".55"/><circle cx="145" cy="62" r="24" fill="#e0a77c"/><path d="M121 58 C121 36 168 32 169 60 C160 48 136 46 121 58Z" fill="#2b1a10"/><path d="M110 150 C112 110 178 110 180 150Z" fill="#111"/></svg></div>
+        <h4>Lumière devant toi</h4><p>Fenêtre ou lampe face à toi. Jamais dans ton dos.</p>
+      </article>
+      <article class="card">
+        <div class="vis"><svg viewBox="0 0 200 150" aria-hidden="true"><circle cx="58" cy="52" r="22" fill="#e0a77c"/><path d="M36 48 C36 26 80 24 80 50 C72 38 50 36 36 48Z" fill="#2b1a10"/><path d="M24 150 C26 104 90 104 92 150Z" fill="#111"/><line x1="84" y1="52" x2="150" y2="52" stroke="#fd9500" stroke-width="3" stroke-dasharray="6 6"/><rect x="146" y="22" width="34" height="62" rx="7" fill="#111"/><rect x="161" y="84" width="4" height="66" fill="#111"/></svg></div>
+        <h4>Vertical, hauteur des yeux</h4><p>Ton tel en portrait, l'objectif pile à hauteur de ton regard.</p>
+      </article>
+      <article class="card y">
+        <div class="vis"><svg viewBox="0 0 200 150" aria-hidden="true"><circle cx="100" cy="75" r="50" fill="#111"/><circle cx="100" cy="75" r="42" fill="none" stroke="#fff72e" stroke-width="6" stroke-dasharray="264" style="animation:dash 5s linear infinite"/><text x="100" y="92" text-anchor="middle" font-family="Anton,Impact,sans-serif" font-size="46" fill="#fff72e">5s</text></svg></div>
+        <h4>Test de 5 secondes</h4><p>Tu filmes, tu regardes : cadrage, lumière, son. OK ? Go.</p>
+      </article>
+    </div><div class="nav"><button type="button" data-d="-1" aria-label="Carte précédente">←</button><button type="button" data-d="1" aria-label="Carte suivante">→</button></div></div>
+  <p class="pf">Pendant</p>
+  <div class="carw"><div class="car" tabindex="0" aria-label="Pendant le tournage">
+      <article class="card">
+        <div class="vis"><svg viewBox="0 0 200 150" aria-hidden="true"><rect x="62" y="12" width="76" height="130" rx="16" fill="#111"/><rect x="72" y="22" width="30" height="30" rx="8" fill="#333"/><circle cx="87" cy="37" r="9" fill="#0b2f4a" stroke="#fff72e" stroke-width="3"/><text x="100" y="100" text-anchor="middle" font-family="Inter,sans-serif" font-weight="800" font-size="11" fill="#fff72e">ARRIÈRE</text><g transform="translate(150 30)"><circle r="16" fill="#fd9500"/><path d="M-6 0 L-1 5 L7 -5" stroke="#111" stroke-width="4" fill="none"/></g></svg></div>
+        <h4>Caméra arrière</h4><p>Jamais la selfie. Pour te cadrer : un repère au sol, l'Apple Watch ou le retour écran du studio.</p>
+      </article>
+      <article class="card">
+        <div class="vis"><div style="position:relative;width:110px;height:44px;border-radius:999px;background:#111;display:flex;justify-content:space-around;align-items:center;color:#fff;font-weight:800"><span style="position:absolute;top:4px;left:46px;width:36px;height:36px;border-radius:50%;background:#fff72e;animation:zoom 3s infinite alternate"></span><span style="position:relative">0,5</span><span style="position:relative;color:#111">×1</span></div></div>
+        <h4>Objectif ×1</h4><p>Jamais le ×0,5. Il déforme ton visage.</p>
+      </article>
+      <article class="card">
+        <div class="vis"><svg viewBox="0 0 200 150" aria-hidden="true"><rect width="200" height="150" fill="#6b4a2c"/><ellipse cx="100" cy="74" rx="30" ry="38" fill="#e0a77c"/><path d="M70 66 C70 30 130 30 130 66 C120 48 82 46 70 66Z" fill="#2b1a10"/><g style="animation:lock 2.6s infinite;transform-origin:100px 72px"><rect x="72" y="44" width="56" height="56" fill="none" stroke="#fff72e" stroke-width="3"/><rect x="66" y="18" width="68" height="18" rx="4" fill="#fff72e"/><text x="100" y="31" text-anchor="middle" font-family="Inter,sans-serif" font-weight="800" font-size="11" fill="#111">AE/AF LOCK</text></g></svg><span class="tap" style="right:auto;left:calc(50% - 11px);top:55%"></span></div>
+        <h4>Verrouille AE/AF</h4><p>Appui long sur ton visage. Puis glisse ton doigt en haut ou en bas pour la luminosité.</p>
+      </article>
+      <article class="card y">
+        <div class="vis"><div class="mini9" style="height:140px;margin:0"><span class="z"></span><span style="position:absolute;left:30%;top:30%;width:40%;height:34%;border-radius:50% 50% 40% 40%;background:#e0a77c"></span><span style="position:absolute;left:58%;top:58%;width:22%;height:14%;background:#fff72e;border:2px solid #111;border-radius:3px"></span></div></div>
+        <h4>Tout au centre</h4><p>Visage et produit au milieu, dès le tournage. Pense safe zone.</p>
+      </article>
+    </div><div class="nav"><button type="button" data-d="-1" aria-label="Carte précédente">←</button><button type="button" data-d="1" aria-label="Carte suivante">→</button></div></div>
+</div></div></section>
+
+<section id="safe" data-t="Safe zone"><div class="w">
+<div class="hd">
+  <span class="n">4</span>
+  <h2>Safe zone</h2>
+  <p class="lead">TikTok et Reels : même format, 1080 × 1920. Une vidéo, deux plateformes.</p>
+</div><div class="bd">
+  <p class="rule">Tes sous-titres restent <mark>dans la zone</mark>. Toujours.</p>
+  <div class="sz">
+    <img src="/safe-zone-klinch.png" alt="Calque Safe zones Klinch 1080 × 1920 : zone transparente au centre, bordures jaunes à éviter">
+    <ul class="do">
+      <li><b>Télécharge le calque.</b></li>
+      <li><b>Pose-le sur ta vidéo dans CapCut.</b></li>
+      <li><b>Monte avec.</b><span>Texte, visage, produit : jamais sur le jaune.</span></li>
+      <li><b>Supprime-le avant l'export.</b></li>
+    </ul>
+  </div>
+  <a class="btn" id="dl" href="/safe-zone-klinch.png" download="safe-zone-klinch-1080x1920.png">Télécharger le calque</a>
+  <p class="small">Sur iPhone, pour l'avoir dans tes Photos : <button class="lk lkb" id="open" type="button">affiche l'image en grand</button> puis appui long → « Enregistrer dans Photos ».</p>
+  <div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Calque safe zone en grand">
+    <div class="lbin">
+      <p><b>Appui long sur l'image</b> → « Enregistrer dans Photos ».<br>Sur ordi : clic droit → « Enregistrer l'image sous ».</p>
+      <img src="/safe-zone-klinch.png" alt="Calque Safe zones Klinch 1080 × 1920">
+      <button class="btn" id="lbx" type="button">Fermer</button>
+    </div>
+  </div>
+</div></div></section>
+
+<section id="export" data-t="L'export CapCut"><div class="w">
+<div class="hd">
+  <span class="n">5</span>
+  <h2>L'export sur CapCut</h2>
+  <p class="lead">Les mêmes réglages, à chaque vidéo.</p>
+</div><div class="bd">
+  <div class="figs">
+    <div><strong>1080p</strong><span>1080 × 1920, pas de 4K</span></div>
+    <div><strong>30 i/s</strong><span>comme ta timeline</span></div>
+    <div><strong>MP4</strong><span>H.264</span></div>
+    <div><strong>Qualité</strong><span>haute, ou 10–16 Mb/s</span></div>
+  </div>
+  <ul class="do">
+    <li><b>Projet en 9:16 dès le début.</b><span>Jamais recadré à la fin.</span></li>
+    <li class="no"><b>60 i/s si t'as filmé en 30.</b><span>Ça n'apporte rien et ça alourdit le fichier.</span></li>
+    <li><b>Exporte une seule fois.</b><span>Chaque export abîme l'image.</span></li>
+  </ul>
+  <div class="memo">
+    <h3>Mémo avant d'exporter</h3>
+    <ul>
+      <li>Visage visible et bien éclairé</li>
+      <li>Image droite, nette, pas déformée</li>
+      <li>Texte, visage, produit dans la safe zone</li>
+      <li>Calque safe zone supprimé</li>
+      <li>1080 × 1920 · 30 i/s · MP4 · qualité haute</li>
+    </ul>
+  </div>
+</div></div></section>
+
+<section id="enligne" data-t="Publier la vidéo"><div class="w">
+<div class="hd">
+  <span class="n">6</span>
+  <h2>Publier la vidéo</h2>
+  <p class="lead">Active la HD, sinon l'appli compresse ta vidéo. Un bouton, c'est tout.</p>
+</div><div class="bd">
+  <p class="pf">TikTok</p>
+  <div class="shots">
+    <figure><img src="/img/tiktok-1.jpg" alt="Écran de publication TikTok, Plus encadré en rouge"><figcaption><b>1</b>Au moment de publier, tape « Plus »</figcaption></figure>
+    <figure><img src="/img/tiktok-2.jpg" alt="Menu Plus de TikTok, Autoriser les importations de haute qualité activé et encadré en rouge"><figcaption><b>2</b>Active les importations haute qualité</figcaption></figure>
+  </div>
+  <p class="pf">Instagram</p>
+  <div class="shots">
+    <figure><img src="/img/insta-1.jpg" alt="Paramètres et activité d'Instagram, Qualité du contenu multimédia encadré en rouge"><figcaption><b>1</b>Paramètres et activité → Qualité du contenu multimédia</figcaption></figure>
+    <figure><img src="/img/insta-2.jpg" alt="Importer dans la qualité optimale activé et encadré en rouge"><figcaption><b>2</b>Active « Importer dans la qualité optimale »</figcaption></figure>
+  </div>
+  <div class="pc">
+    <svg viewBox="0 0 220 110" aria-hidden="true"><rect x="10" y="22" width="78" height="52" rx="6" fill="#fff"/><rect x="18" y="30" width="62" height="36" rx="3" fill="#111"/><rect x="2" y="74" width="94" height="8" rx="3" fill="#fff"/><path d="M104 52 H150" stroke="#fff72e" stroke-width="5" stroke-dasharray="8 7"/><path d="M144 41 L156 52 L144 63" stroke="#fff72e" stroke-width="5" fill="none" stroke-linecap="round"/><rect x="170" y="12" width="42" height="80" rx="9" fill="#fff"/><rect x="176" y="20" width="30" height="64" rx="4" fill="#111"/></svg>
+    <h3>Tu montes sur ordi ?</h3>
+    <p>Transfère en <b>AirDrop</b> ou avec <a class="lk" href="https://fromsmash.com/fr">Smash</a>. Ça garde la qualité.</p>
+    <p class="nope">Jamais WhatsApp : il écrase ta vidéo.</p>
+  </div>
+</div></div></section>
+
+<section id="musique" data-t="La musique"><div class="w">
+<div class="hd">
+  <span class="n">7</span>
+  <h2>La musique</h2>
+  <p class="lead">Ton son fait partie de ton identité. Comme tes couleurs.</p>
+</div><div class="bd">
+  <ul class="do">
+    <li><b>Le rythme suit ton montage.</b><span>Rapide pour un haul ou des transitions. Calme pour un GRWM.</span></li>
+    <li><b>L'ambiance colle à ton compte.</b></li>
+  </ul>
+  <p class="pf">Trouve les sons du moment sur Insta</p>
+  <div class="shots">
+    <figure><img src="/img/son-1.jpg" alt="Page d'un son Instagram, Voir toutes les chansons populaires encadré en rouge"><figcaption><b>1</b>Tape le son d'un Reel, puis ••• en haut à droite</figcaption></figure>
+    <figure><img src="/img/son-2.jpg" alt="Liste des audios populaires sur Instagram"><figcaption><b>2</b>Le top des sons, et les vidéos qui les utilisent</figcaption></figure>
+  </div>
+  <ul class="do" style="margin-top:20px">
+    <li><b>Ajoute le son au moment de publier.</b><span>Depuis la bibliothèque de l'app, pas dans CapCut. Sinon ta vidéo peut finir muette. Sauf si le son est certifié libre de droits.</span></li>
+    <li><b>Son d'une trend introuvable ?</b><span>Reprends le format (structure, transitions, punchline). Trouve le titre avec Shazam ou dans la recherche de l'app.</span></li>
+  </ul>
+</div></div></section>
+
+<section id="horaires" data-t="Quand poster"><div class="w">
+<div class="hd">
+  <span class="n">8</span>
+  <h2>Quand poster</h2>
+  <p class="lead">Y a pas d'heure magique. Commence sur ces deux créneaux.</p>
+</div><div class="bd">
+  <div class="slots">
+    <div class="s1"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="9" fill="#111"/><g stroke="#111" stroke-width="3" stroke-linecap="round"><path d="M20 3v5M20 32v5M3 20h5M32 20h5M8 8l3.5 3.5M28.5 28.5L32 32M8 32l3.5-3.5M28.5 11.5L32 8"/></g></svg><strong>18h–19h</strong><span>Fin de journée</span></div>
+    <div class="s2"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M26 6a15 15 0 1 0 8 22A12 12 0 0 1 26 6Z" fill="#fff72e"/></svg><strong>21h–22h</strong><span>Soirée</span></div>
+  </div>
+  <p>Pendant <b>4 semaines</b>. Ensuite, regarde quand tes abonnés sont actifs (TikTok Analytics, stats Insta) et cale-toi dessus.</p>
+</div></div></section>
+
+<section id="contenus" data-t="Quoi poster"><div class="w">
+<div class="hd">
+  <span class="n">9</span>
+  <h2>Quoi poster</h2>
+  <p class="lead">Chaque vidéo fait au moins une de ces 3 choses.</p>
+</div><div class="bd">
+  <div class="trio">
+    <div class="t1"><span>1</span><b>Faire découvrir</b><p>Une pièce, un outfit, un style, un haul, un unboxing, une trend à ta sauce.</p></div>
+    <div class="t2"><span>2</span><b>Donner RDV au live</b><p>« Ce soir, on vend… » + la pièce star + l'heure.</p></div>
+    <div class="t3"><span>3</span><b>Faire acheter sur Klinch</b><p>Les vêtements que tu portes.</p></div>
+  </div>
+  <div class="hook">
+    <p class="pf">Le hook</p>
+    <div class="hbar"><b>0–2 s</b><span>le reste de ta vidéo</span></div>
+    <p>Tout se joue là. Ça doit marcher <b>son coupé</b> : texte à l'écran + une action qu'on voit.</p>
+    <p style="margin-top:12px">Les meilleurs hooks demandent <b>zéro montage</b>. Ils marchent parce qu'ils <b>cassent ce que le viewer s'attend à voir</b>.</p>
+    <div class="tip">
+      <img src="/img/hook.jpg" alt="Recherche TikTok « this is a hook » : des créateurs qui font des accroches face caméra">
+      <div>
+        <p class="pf" style="margin-top:0">Ta mine d'inspi</p>
+        <p>Ouvre TikTok, tape dans la recherche :</p>
+        <p class="srch">This is a hook</p>
+        <p class="small">Plein d'exemples d'accroches à reprendre à ta sauce.</p>
+      </div>
+    </div>
+  </div>
+  <div class="memo">
+    <h3>Mémo avant de publier</h3>
+    <ul>
+      <li>Hook en 2 s, compréhensible son coupé</li>
+      <li>Découvrir, RDV au live ou acheter sur Klinch</li>
+      <li>Haute qualité activée</li>
+      <li>Son ajouté depuis l'app</li>
+      <li>Posté sur ton créneau</li>
+    </ul>
+  </div>
+</div></div></section>
+
+<section id="comptes" data-t="Inspi"><div class="w">
+<div class="hd">
+  <span class="n">10</span>
+  <h2>Comptes inspirants</h2>
+  <p class="lead">Regarde comment ils font. Puis fais-le à ta façon.</p>
+</div><div class="bd">
+  <div class="acc" id="acc"></div>
+</div></div></section>
+</main>
+
+<footer><div class="w"><img src="/logo.png" alt="Klinch"><span>Programme Klinch Creators</span></div></footer>
+
+<script>
+{
+const A={
+  Femme:[["elisehoogerdijk","ig"],["aldarasm","ig"],["carlaaa.cass","ig"],["hannaroslan","ig"],["mimidrcx","tt"],["casaneva.fr","tt"]],
+  Homme:[["gasnam","ig"],["isaiahstolp_","ig"],["izayuhh","tt"],["yxs_fashion","ig"],["oreliuss","ig"],["marco_hausdoerfer","ig"],["camgcooper","ig"],["thibautvanuffelen","ig"],["avishaieller","ig"],["zayedblv","ig"],["rvsho","ig"]]
+};
+const url=(h,p)=>p==="tt"?"https://www.tiktok.com/@"+h:"https://www.instagram.com/"+h+"/";
+document.getElementById("acc").innerHTML=Object.entries(A).map(([g,l])=>`<div><h3>${g}</h3><ul>${l.map(([h,p])=>`<li><a href="${url(h,p)}"><span>@${h}</span><em class="${p}">${p==="tt"?"TikTok":"Insta"}</em></a></li>`).join("")}</ul></div>`).join("");
+
+document.querySelectorAll(".carw").forEach(w=>{
+  const c=w.querySelector(".car");
+  const go=d=>{const card=c.querySelector(".card");c.scrollBy({left:d*((card?card.getBoundingClientRect().width:260)+14),behavior:"smooth"})};
+  w.querySelectorAll(".nav button").forEach(b=>b.addEventListener("click",()=>go(+b.dataset.d)));
+  c.addEventListener("keydown",e=>{if(e.key==="ArrowRight"){e.preventDefault();go(1)}if(e.key==="ArrowLeft"){e.preventDefault();go(-1)}});
+});
+const prog=document.getElementById("prog"),ch=document.getElementById("ch"),secs=[...document.querySelectorAll("[data-t]")];
+const onScroll=()=>{const h=document.documentElement,max=h.scrollHeight-h.clientHeight;prog.style.width=(max>0?h.scrollTop/max*100:0)+"%";
+  let cur="Kit créateur";secs.forEach((s,i)=>{if(s.getBoundingClientRect().top<120)cur=(i+1)+" · "+s.dataset.t});ch.textContent=cur};
+addEventListener("scroll",onScroll,{passive:true});onScroll();
+
+const op=document.getElementById("open"),lb=document.getElementById("lb");
+const showLb=()=>{lb.hidden=false;document.getElementById("lbx").focus()};
+const hideLb=()=>{lb.hidden=true;op.focus()};
+op.addEventListener("click",showLb);
+document.getElementById("lbx").addEventListener("click",hideLb);
+lb.addEventListener("click",e=>{if(e.target===lb)hideLb()});
+addEventListener("keydown",e=>{if(e.key==="Escape"&&!lb.hidden)hideLb()});
+}
+</script>
+</body>
+</html>
