@@ -46,12 +46,18 @@ a{color:inherit}
 .hero .tocl{font-weight:700;font-size:14px;color:#aaa;margin:44px auto 12px;max-width:none}
 .toc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:0 auto;padding:0;list-style:none;counter-reset:t;max-width:880px;text-align:left}
 .toc li{counter-increment:t}
-.toc a{display:flex;gap:10px;align-items:center;min-height:56px;padding:8px 12px;border-radius:14px;background:var(--y);color:var(--k);border:1.5px solid var(--y);text-decoration:none;font-weight:700;font-size:15px;line-height:1.2;transition:background .15s,transform .15s}
-.toc a::before{content:counter(t);flex:none;width:28px;height:28px;border-radius:50%;background:var(--k);color:var(--y);display:grid;place-items:center;font:400 15px Anton,Impact,sans-serif}
-.toc a::after{content:"↓";margin-left:auto;color:var(--k);font-weight:800}
-.toc a:hover,.toc a:focus-visible{background:var(--k);color:var(--y);border-color:var(--y);outline:none}
-.toc a:hover::before,.toc a:focus-visible::before{background:var(--y);color:var(--k)}
-.toc a:hover::after,.toc a:focus-visible::after{color:var(--y)}
+.toc a{display:flex;gap:10px;align-items:center;min-height:56px;padding:8px 12px;border-radius:14px;background:#1f1f1f;border:1.5px solid #333;text-decoration:none;font-weight:700;font-size:15px;line-height:1.2;transition:background .15s,transform .15s}
+.toc a::before{content:counter(t);flex:none;width:28px;height:28px;border-radius:50%;background:var(--y);color:var(--k);display:grid;place-items:center;font:400 15px Anton,Impact,sans-serif}
+.toc a::after{content:"↓";margin-left:auto;color:var(--y);font-weight:800}
+.toc a:hover,.toc a:focus-visible{background:var(--y);color:var(--k);border-color:var(--y);outline:none}
+.toc a:hover::before,.toc a:focus-visible::before{background:var(--k);color:var(--y)}
+.toc a:hover::after,.toc a:focus-visible::after{color:var(--k)}
+.toc li:last-child a{background:var(--y);color:var(--k);border-color:var(--y)}
+.toc li:last-child a::before{background:var(--k);color:var(--y)}
+.toc li:last-child a::after{color:var(--k)}
+.toc li:last-child a:hover,.toc li:last-child a:focus-visible{background:#1f1f1f;color:#fff}
+.toc li:last-child a:hover::before,.toc li:last-child a:focus-visible::before{background:var(--y);color:var(--k)}
+.toc li:last-child a:hover::after,.toc li:last-child a:focus-visible::after{color:var(--y)}
 .toc a:active{transform:scale(.97)}
 @media(min-width:900px){.toc{grid-template-columns:repeat(4,minmax(0,1fr))}}
 
