@@ -220,6 +220,10 @@ h4{font-family:Anton,"Arial Narrow",Impact,sans-serif;font-weight:400;text-trans
 .ref .av{flex:none;width:52px;height:52px;border-radius:50%;background:var(--y);display:grid;place-items:center;font:400 24px Anton,Impact,sans-serif;border:2px solid var(--k)}
 .ref b{font-size:19px;display:block}
 .ref p{font-size:15px;color:var(--g)}
+.hdr{padding:18px 20px;border-radius:20px;border:2.5px solid var(--o);background:#fff6e8;margin:8px 0 32px}
+.hdr p{font-size:15px;margin-bottom:8px}.hdr p:last-child{margin-bottom:0}
+.hdr .wt{font:400 22px/1.1 Anton,Impact,sans-serif;text-transform:uppercase;margin-bottom:10px;display:flex;gap:8px;align-items:center}
+.hdr .wt::before{content:"!";flex:none;width:26px;height:26px;border-radius:50%;background:var(--o);color:var(--k);display:grid;place-items:center;font-size:17px}
 .warn{display:grid;grid-template-columns:minmax(0,130px) minmax(0,1fr);gap:18px;align-items:center;padding:16px;border-radius:20px;border:2.5px solid var(--o);background:#fff6e8;margin-bottom:32px}
 .warn img{border-radius:12px}
 .warn p{font-size:15px;margin-bottom:8px}.warn p:last-child{margin-bottom:0}
@@ -490,10 +494,15 @@ h4{font-family:Anton,"Arial Narrow",Impact,sans-serif;font-weight:400;text-trans
   </div>
   <div class="shots">
     <figure><img src="/img/export-1.jpg" alt="Montage CapCut, flèche rouge vers le bouton Exporter en haut à droite"><figcaption><b>1</b>Tape « Exporter » en haut à droite</figcaption></figure>
-    <figure><img src="/img/export-2.jpg" alt="Réglages d'export CapCut : résolution 1080P, fréquence d'images 30, débit binaire 10"><figcaption><b>2</b>Règle 1080P, 30 et le débit binaire (10)</figcaption></figure>
+    <figure><img src="/img/export-2.jpg" alt="Réglages d'export CapCut : résolution 1080P, fréquence d'images 30, débit binaire 10, Smart HDR désactivé et encadré en rouge"><figcaption><b>2</b>Règle 1080P, 30, débit 10 et <strong>coupe Smart HDR</strong></figcaption></figure>
     <figure><img src="/img/export-3.jpg" alt="CapCut : enregistrement effectué sur l'appareil, boutons de partage TikTok, Instagram, WhatsApp"><figcaption><b>3</b>C'est enregistré dans ta galerie</figcaption></figure>
   </div>
   <p class="hint">Swipe →</p>
+  <div class="hdr">
+    <p class="wt">Smart HDR : toujours sur off</p>
+    <p><b>Vérifie à chaque export</b> que le bouton est bien coupé.</p>
+    <p>Sinon tes couleurs changent : vidéo trop lumineuse sur certains tels, délavée sur d'autres, et la couleur des pièces n'est plus fidèle.</p>
+  </div>
   <ul class="do">
     <li class="no"><b>60 i/s si t'as filmé en 30.</b><span>Ça n'apporte rien et ça alourdit le fichier.</span></li>
     <li><b>Exporte une seule fois.</b><span>Chaque export abîme l'image.</span></li>
@@ -506,6 +515,7 @@ h4{font-family:Anton,"Arial Narrow",Impact,sans-serif;font-weight:400;text-trans
       <li>Texte, visage, produit dans la safe zone</li>
       <li>Calque safe zone et clip noir CapCut supprimés</li>
       <li>1080 × 1920 · 30 i/s · MP4 · qualité haute</li>
+      <li>Smart HDR coupé</li>
     </ul>
   </div>
 </div></div></section>
