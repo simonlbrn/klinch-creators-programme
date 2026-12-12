@@ -12,7 +12,7 @@
 <meta name="apple-mobile-web-app-title" content="Klinch Creators">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Programme Klinch Creators">
-<meta property="og:description" content="Ton kit créateur : 11 points pour être au top sur ta création de contenu.">
+<meta property="og:description" content="Ton kit créateur : 12 points pour être au top sur ta création de contenu.">
 <meta property="og:image" content="/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -46,12 +46,12 @@ a{color:inherit}
 .hero .tocl{font-weight:700;font-size:14px;color:#aaa;margin:44px auto 12px;max-width:none}
 .toc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:0 auto;padding:0;list-style:none;counter-reset:t;max-width:880px;text-align:left}
 .toc li{counter-increment:t}
-.toc a{display:flex;gap:10px;align-items:center;min-height:56px;padding:8px 12px;border-radius:14px;background:#1f1f1f;border:1.5px solid #333;text-decoration:none;font-weight:700;font-size:15px;line-height:1.2;transition:background .15s,transform .15s}
-.toc a::before{content:counter(t);flex:none;width:28px;height:28px;border-radius:50%;background:var(--y);color:var(--k);display:grid;place-items:center;font:400 15px Anton,Impact,sans-serif}
-.toc a::after{content:"↓";margin-left:auto;color:var(--y);font-weight:800}
-.toc a:hover,.toc a:focus-visible{background:var(--y);color:var(--k);border-color:var(--y);outline:none}
-.toc a:hover::before,.toc a:focus-visible::before{background:var(--k);color:var(--y)}
-.toc a:hover::after,.toc a:focus-visible::after{color:var(--k)}
+.toc a{display:flex;gap:10px;align-items:center;min-height:56px;padding:8px 12px;border-radius:14px;background:var(--y);color:var(--k);border:1.5px solid var(--y);text-decoration:none;font-weight:700;font-size:15px;line-height:1.2;transition:background .15s,transform .15s}
+.toc a::before{content:counter(t);flex:none;width:28px;height:28px;border-radius:50%;background:var(--k);color:var(--y);display:grid;place-items:center;font:400 15px Anton,Impact,sans-serif}
+.toc a::after{content:"↓";margin-left:auto;color:var(--k);font-weight:800}
+.toc a:hover,.toc a:focus-visible{background:var(--k);color:var(--y);border-color:var(--y);outline:none}
+.toc a:hover::before,.toc a:focus-visible::before{background:var(--y);color:var(--k)}
+.toc a:hover::after,.toc a:focus-visible::after{color:var(--y)}
 .toc a:active{transform:scale(.97)}
 @media(min-width:900px){.toc{grid-template-columns:repeat(4,minmax(0,1fr))}}
 
@@ -203,6 +203,17 @@ h4{font-family:Anton,"Arial Narrow",Impact,sans-serif;font-weight:400;text-trans
 .hook{margin-bottom:28px}
 .cc{border-radius:20px;border:1px solid var(--l)}
 .ccf{margin:0 0 32px}.ccf figcaption{font-size:15px;color:var(--g);margin-top:10px}
+.free{display:grid;grid-template-columns:minmax(0,130px) minmax(0,1fr);gap:18px;align-items:center;padding:16px;border-radius:20px;background:#f6f4ef;margin-bottom:20px}
+.free img{border-radius:12px;border:1px solid var(--l)}
+.free p{font-size:15px;margin-bottom:8px}.free p:last-child{margin-bottom:0}
+.free .ft{font:400 24px/1.1 Anton,Impact,sans-serif;text-transform:uppercase;margin-bottom:10px}
+.free .ft::after{content:"";display:block;width:44px;height:6px;background:var(--y);border-radius:3px;margin-top:8px}
+.refs{display:grid;gap:12px}
+@media(min-width:620px){.refs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.ref{display:flex;gap:14px;align-items:center;padding:18px;border-radius:20px;background:#f6f4ef}
+.ref .av{flex:none;width:52px;height:52px;border-radius:50%;background:var(--y);display:grid;place-items:center;font:400 24px Anton,Impact,sans-serif;border:2px solid var(--k)}
+.ref b{font-size:19px;display:block}
+.ref p{font-size:15px;color:var(--g)}
 .warn{display:grid;grid-template-columns:minmax(0,130px) minmax(0,1fr);gap:18px;align-items:center;padding:16px;border-radius:20px;border:2.5px solid var(--o);background:#fff6e8;margin-bottom:32px}
 .warn img{border-radius:12px}
 .warn p{font-size:15px;margin-bottom:8px}.warn p:last-child{margin-bottom:0}
@@ -241,7 +252,7 @@ h4{font-family:Anton,"Arial Narrow",Impact,sans-serif;font-weight:400;text-trans
   <div class="w">
     <div>
     <h1>Ton kit<br><span class="tag">créateur</span><br>Klinch</h1>
-    <p>Garde ce kit sous la main sur ton tel et scrolle les 11 points pour être au top sur ta création de contenu.</p>
+    <p>Garde ce kit sous la main sur ton tel et scrolle les 12 points pour être au top sur ta création de contenu.</p>
     </div>
     <p class="tocl">Choisis un point pour y aller direct</p>
     <ol class="toc">
@@ -256,6 +267,7 @@ h4{font-family:Anton,"Arial Narrow",Impact,sans-serif;font-weight:400;text-trans
       <li><a href="#enligne">Publier une vidéo</a></li>
       <li><a href="#horaires">Quand poster ?</a></li>
       <li><a href="#comptes">Les comptes pour s'inspirer</a></li>
+      <li><a href="#contact">Une question ?</a></li>
     </ol>
   </div>
 </header>
@@ -382,6 +394,14 @@ h4{font-family:Anton,"Arial Narrow",Impact,sans-serif;font-weight:400;text-trans
   <h2>Monter une vidéo</h2>
   <p class="lead">Sur CapCut, depuis ton iPhone ou ton ordi. Comme tu préfères.</p>
 </div><div class="bd">
+  <div class="free">
+    <img src="/img/capcut-accueil.jpg" alt="Écran d'accueil de l'app CapCut avec le bouton Nouvelle vidéo">
+    <div>
+      <p class="ft">Gratuit. Sans compte.</p>
+      <p>CapCut est <b>gratuit</b>. Pas besoin de créer un compte pour monter : libre à toi.</p>
+      <p>Ouvre l'app, tape <b>«&nbsp;Nouvelle vidéo&nbsp;»</b> et c'est parti.</p>
+    </div>
+  </div>
   <div class="warn">
     <img src="/img/capcut-clip-noir.jpg" alt="Timeline CapCut : le clip noir avec le logo CapCut ajouté à la fin est sélectionné, une flèche rouge montre le bouton Supprimer">
     <div>
@@ -527,6 +547,18 @@ h4{font-family:Anton,"Arial Narrow",Impact,sans-serif;font-weight:400;text-trans
   <p class="lead">Regarde comment ils font. Puis fais-le à ta façon.</p>
 </div><div class="bd">
   <div class="acc" id="acc"></div>
+</div></div></section>
+
+<section id="contact" data-t="Une question ?"><div class="w">
+<div class="hd">
+  <span class="n">12</span>
+  <h2>Une question ? Contacte-nous</h2>
+  <p class="lead">Écris-nous sur WhatsApp pour toutes tes questions.</p>
+</div><div class="bd">
+  <div class="refs">
+    <div class="ref"><span class="av">S</span><div><b>Simon</b><p>Vidéos organiques et développement de ton compte.</p></div></div>
+    <div class="ref"><span class="av">I</span><div><b>Ishaac</b><p>Live Shopping et studios de production.</p></div></div>
+  </div>
 </div></div></section>
 
 </main>
