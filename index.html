@@ -201,7 +201,13 @@ h4{font-family:Anton,"Arial Narrow",Impact,sans-serif;font-weight:400;text-trans
 .t2{background:var(--y)}.t2 span{background:var(--k);color:var(--y)}
 .t3{background:var(--k);color:#fff}.t3 span{background:var(--y);color:var(--k)}.t3 p{color:#ccc}
 .hook{margin-bottom:28px}
-.cc{border-radius:20px;margin-bottom:28px;border:1px solid var(--l)}
+.cc{border-radius:20px;border:1px solid var(--l)}
+.ccf{margin:0 0 32px}.ccf figcaption{font-size:15px;color:var(--g);margin-top:10px}
+.warn{display:grid;grid-template-columns:minmax(0,130px) minmax(0,1fr);gap:18px;align-items:center;padding:16px;border-radius:20px;border:2.5px solid var(--o);background:#fff6e8;margin-bottom:32px}
+.warn img{border-radius:12px}
+.warn p{font-size:15px;margin-bottom:8px}.warn p:last-child{margin-bottom:0}
+.warn .wt{font:400 22px/1.1 Anton,Impact,sans-serif;text-transform:uppercase;margin-bottom:10px;display:flex;gap:8px;align-items:center}
+.warn .wt::before{content:"!";flex:none;width:26px;height:26px;border-radius:50%;background:var(--o);color:var(--k);display:grid;place-items:center;font-size:17px}
 .hook .pf{margin-top:0}
 .tip{display:grid;grid-template-columns:minmax(0,120px) minmax(0,1fr);gap:18px;align-items:center;margin-top:24px;padding:16px;border-radius:20px;background:#f6f4ef}
 .tip img{border-radius:12px}
@@ -376,7 +382,14 @@ h4{font-family:Anton,"Arial Narrow",Impact,sans-serif;font-weight:400;text-trans
   <h2>Monter une vidéo</h2>
   <p class="lead">Sur CapCut, depuis ton iPhone ou ton ordi. Comme tu préfères.</p>
 </div><div class="bd">
-  <img class="cc" src="/img/capcut.jpg" alt="CapCut sur téléphone : connexion avec TikTok, choix du format 9:16, puis partage vers TikTok, Instagram ou WhatsApp">
+  <div class="warn">
+    <img src="/img/capcut-clip-noir.jpg" alt="Timeline CapCut : le clip noir avec le logo CapCut ajouté à la fin est sélectionné, une flèche rouge montre le bouton Supprimer">
+    <div>
+      <p class="wt">Supprime le clip noir CapCut</p>
+      <p>À chaque nouvelle vidéo, CapCut ajoute tout seul un clip noir avec son logo à la fin.</p>
+      <p><b>Tape dessus dans la timeline</b>, puis <b>«&nbsp;Supprimer&nbsp;»</b>. À chaque fois.</p>
+    </div>
+  </div>
   <ul class="do">
     <li><b>Projet en 9:16 dès le début.</b><span>Jamais recadré à la fin.</span></li>
     <li><b>Pose le calque safe zone</b><span>dès que tu commences à monter. Tout est au <a class="lk" href="#safe">point 6</a>.</span></li>
@@ -449,6 +462,7 @@ h4{font-family:Anton,"Arial Narrow",Impact,sans-serif;font-weight:400;text-trans
     <div><strong>MP4</strong><span>H.264</span></div>
     <div><strong>Qualité</strong><span>haute, ou 10–16 Mb/s</span></div>
   </div>
+  <figure class="ccf"><img class="cc" src="/img/capcut-export.jpg" alt="CapCut : nouveau projet, bouton 1080P encadré en rouge, réglages résolution 1080p et 30 images par seconde, flèche rouge vers le bouton d'export"><figcaption>Tape <b>1080P</b> en haut, règle <b>1080p</b> et <b>30</b>, puis la flèche pour exporter.</figcaption></figure>
   <ul class="do">
     <li class="no"><b>60 i/s si t'as filmé en 30.</b><span>Ça n'apporte rien et ça alourdit le fichier.</span></li>
     <li><b>Exporte une seule fois.</b><span>Chaque export abîme l'image.</span></li>
@@ -459,7 +473,7 @@ h4{font-family:Anton,"Arial Narrow",Impact,sans-serif;font-weight:400;text-trans
       <li>Visage visible et bien éclairé</li>
       <li>Image droite, nette, pas déformée</li>
       <li>Texte, visage, produit dans la safe zone</li>
-      <li>Calque safe zone supprimé</li>
+      <li>Calque safe zone et clip noir CapCut supprimés</li>
       <li>1080 × 1920 · 30 i/s · MP4 · qualité haute</li>
     </ul>
   </div>
