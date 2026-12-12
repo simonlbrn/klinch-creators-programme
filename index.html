@@ -62,7 +62,9 @@ a{color:inherit}
 @media(min-width:900px){.toc{grid-template-columns:repeat(4,minmax(0,1fr))}}
 
 /* sections */
-section{padding:72px 0 8px}
+section{padding:72px 0 80px}
+main section:nth-of-type(even){background:#f6f4ef}
+main section:nth-of-type(even) :is(.card .vis,.t1,.free,.ref,.tip,.hbar span){background:#fff}
 .n{font:400 18px Anton,Impact,sans-serif;color:var(--o);display:block;margin-bottom:6px}
 h2{font-size:clamp(38px,9vw,54px);margin-bottom:14px}
 .lead{font-size:19px;color:var(--g);margin-bottom:32px;max-width:32ch}
@@ -83,8 +85,9 @@ hr{border:0;border-top:1px solid var(--l);margin:72px 0 0}
 .shots figcaption{font-size:15px;margin-top:10px;font-weight:600}
 .shots figcaption b{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--k);color:var(--y);font-size:13px;margin-right:6px}
 .hint{font-size:14px;color:var(--g);margin:-8px 0 26px}
-.pf{font-weight:800;font-size:15px;margin:28px 0 12px;display:flex;align-items:center;gap:8px}
-.pf::before{content:"";width:8px;height:8px;background:var(--o);border-radius:2px}
+.pf{font:400 24px/1.1 Anton,"Arial Narrow",Impact,sans-serif;text-transform:uppercase;margin:40px 0 14px;display:flex;align-items:center;gap:10px}
+.pf:first-child{margin-top:0}
+.pf::before{content:"";flex:none;width:10px;height:10px;background:var(--o);border-radius:2px}
 
 /* memo */
 .memo{background:var(--y);border-radius:20px;padding:24px 24px 26px;margin:40px 0 0}
@@ -131,7 +134,7 @@ hr{border:0;border-top:1px solid var(--l);margin:72px 0 0}
 .acc a em.tt{background:var(--y);color:var(--k)}
 .acc a:hover span,.acc a:focus-visible span{text-decoration:underline}
 
-footer{background:var(--k);color:#aaa;font-size:14px;margin-top:88px;padding:36px 0}
+footer{background:var(--k);color:#aaa;font-size:14px;padding:36px 0}
 footer .w{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
 footer img{height:30px;width:auto}
 
@@ -145,7 +148,7 @@ h4{font-family:Anton,"Arial Narrow",Impact,sans-serif;font-weight:400;text-trans
 .hero .w{display:grid;gap:8px}
 @media(min-width:900px){
  .hero{padding:88px 0 96px}
- section{padding:104px 0 8px}
+ section{padding:104px 0 112px}
  section .w{display:grid;grid-template-columns:minmax(0,360px) minmax(0,1fr);gap:64px;align-items:start}
  .hd{position:sticky;top:88px}
  .bd{max-width:660px}
