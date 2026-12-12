@@ -35,7 +35,7 @@ puis crée chez ton registrar l'enregistrement DNS indiqué par Vercel.
 
 ## Après la mise en ligne
 
-Dans `index.html`, remplace `content="/og.png"` par l'adresse complète,
+L'aperçu du lien pointe sur https://klinch-creators-programme.vercel.app/og.png. Si tu changes de domaine, mets à jour `og:url` et `og:image` dans `index.html`.
 par ex. `content="https://creators.klinch.app/og.png"` : WhatsApp et Instagram
 ont besoin d'une adresse complète pour afficher l'aperçu du lien.
 
